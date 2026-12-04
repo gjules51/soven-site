@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connected</title><style>body{margin:0;background:#1c1428;color:#f3eee4;font:17px/1.6 Georgia,serif}main{max-width:720px;margin:0 auto;padding:40px 16px}h1{color:#e8b848;font-weight:normal}code{display:block;word-break:break-all;background:#2c2238;padding:12px;border-radius:6px;margin:12px 0}</style></head><body><main>
+<h1>Soven Uploader</h1>
+<p id="msg">Finishing sign-in…</p>
+<code id="code" hidden></code>
+<script>
+var p=new URLSearchParams(location.search),c=p.get("code"),e=p.get("error");
+var m=document.getElementById("msg"),b=document.getElementById("code");
+if(c){m.textContent="Connected. Copy this one-time code and give it to SOVEN's setup (it expires in a few minutes):";b.textContent=c;b.hidden=false;}
+else if(e){m.textContent="Sign-in was not completed: "+(p.get("error_description")||e);}
+else{m.textContent="This page finishes TikTok sign-in for Soven Uploader. Nothing to do here.";}
+</script>
+</main></body></html>
